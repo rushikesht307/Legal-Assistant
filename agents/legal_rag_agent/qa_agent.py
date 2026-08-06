@@ -9,7 +9,7 @@ class QAAgent:
         self.router = router
 
     def get_context(self, question, has_document, general=False):
-        # the router decides: "document" or "knowledge"
+        # the router decides -> "document" or "knowledge"
         mode = self.router.route(
             question,
             has_document=has_document,
