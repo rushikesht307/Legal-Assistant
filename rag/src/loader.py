@@ -7,7 +7,6 @@ class DocumentLoader:
 
     def __init__(self, folder_path: str):
         self.folder_path = Path(folder_path)
-
     def load_documents(self):
         documents = []
 
