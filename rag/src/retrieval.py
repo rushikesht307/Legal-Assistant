@@ -10,7 +10,6 @@ class Retriever:
     def format_context(self, documents: list) -> str:
         if not documents:
             return ""
-
         blocks = []
         for i, doc in enumerate(documents, start=1):
             source = doc.metadata.get("source_file", "unknown")

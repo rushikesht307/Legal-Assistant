@@ -35,6 +35,6 @@ class Vectorizer:
         return vector_db
 
     def create_retriever(self, vector_store, k=5):
-        return vector_store.as_retriever(
+        return vector_store.as_retriever(  # by default search_type = "similarity" or can use "mmr"
             search_kwargs={"k": k}
         )
